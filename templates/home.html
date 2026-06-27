@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+   <link rel="stylesheet"
+    href="{{url_for('static',filename='style2.css')}}">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"rel="stylesheet">
+
+
+
+
+</head>
+<body >
+
+<h1 id="Hh1"> AI Collage Of Technology And Engineering</h1>
+<h5 id="Hh5">#Smart Education</h5>
+
+<div id="collegeCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="{{url_for('static',filename='images/collage.jpg')}}" class="d-block w-100" height="300">
+        </div>
+
+        <div class="carousel-item">
+<img src="{{url_for('static',filename='images/collage1.webp')}}" class="d-block w-100" height="300">        </div>
+
+        <div class="carousel-item">
+<img src="{{url_for('static',filename='images/collage2.jpg')}}" class="d-block w-100" height="300">        </div>
+
+        <div class="carousel-item">
+<img src="{{url_for('static',filename='images/collage3.jpg')}}" class="d-block w-100" height="300">        </div>
+
+        <div class="carousel-item">
+<img src="{{url_for('static',filename='images/collage4.jpeg')}}" class="d-block w-100" height="300">        </div>
+
+        <div class="carousel-item">
+<img src="{{url_for('static',filename='images/collage5.webp')}}" class="d-block w-100" height="300">        </div>
+
+
+    </div>
+
+    <button class="carousel-control-prev" type="button"
+            data-bs-target="#collegeCarousel"
+            data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+            data-bs-target="#collegeCarousel"
+            data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+
+
+
+<div class="Hmenu_cantainer">
+
+    <button type="submit"value="text"id="Hstudent">Student details</button>
+
+    <button type="submit" value="text" id="Hattendence">Atendence</button>
+
+    <button type="submit" value="text" id="Hfaculty">Faculty</button>
+
+    <button type="submit" value="text" id="Hfees">Fees</button>
+
+    <button type="submit" value="text" id="Hresult">Marks & Result</button>
+
+    <button type="submit" value="text" id="Hupdate">Updates</button>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

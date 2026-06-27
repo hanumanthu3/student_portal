@@ -1,0 +1,217 @@
+body{
+    background-color:paleturquoise;
+   text-align: center;
+    
+
+
+}
+.container{
+    background-color: white;
+    width: 30%;
+    padding: 50px;
+    border-radius: 15px;
+  
+    margin:auto;
+    height: 40vh;
+    text-align: center;
+    justify-content: center;
+    
+
+    
+}
+.h2{
+    font: weight 400px;;
+    color:blue;
+
+}
+#email{
+    border-radius: 7px;
+    border-width: 3px;
+    height: 20px;
+}
+#password{
+      border-radius: 7px;
+    border-width: 3px;
+    height: 20px;
+
+}
+#login{
+    background-color: blue;
+    border-radius: 7cqmax;
+    font-style: italic;
+    color: white;
+   
+
+        
+    }
+
+#scrole{
+    font-style: italic;
+    color:blue;
+
+ 
+}
+
+#registration{
+    color: brown;
+    font-style: italic;
+}
+
+    
+.Rcantainer{
+    background-color:seagreen;
+    width: 30%;
+    padding: 50px;
+    border-radius: 15px;
+  
+    margin:auto;
+    height: 75vh;
+    text-align: center;
+    justify-content: center;
+    
+  
+}
+
+
+#Rname{
+    border-radius: 7px;
+    width: auto;
+    height: 20px;
+    border-color: brown;
+}
+#Remail{
+     border-radius: 7px;
+    width: auto;
+    height: 20px;
+    border-color: brown;
+
+}
+#Rcell{
+ border-radius: 7px;
+    width: auto;
+    height: 20px;
+    border-color: brown;
+}
+#Rdate{
+     border-radius: 7px;
+    width: auto;
+    height: 20px;
+    border-color: brown;
+}
+#Raadhar{
+     border-radius: 7px;
+    width: auto;
+    height: 20px;
+    border-color: brown;
+}
+#Rpassword{
+        border-radius: 7px;
+    width: auto;
+    height: 20px;
+    border-color: brown;
+}
+#Rregister{
+    background-color: seagreen;
+}
+#Hstudent{
+    background-color: blue;
+    color: white;
+   border-color: brown;
+border-width: 5px;
+position:absolute;
+
+
+
+}
+
+
+.Hmenu_cantainer{
+
+background-color:white;
+color: white;
+border: none;
+padding: 10px 15px;
+border-radius: 10px;
+cursor: pointer;
+
+
+}
+
+.Hmenu_cantainer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+}
+
+#collegeCarousel{
+
+width:100%;
+margin: left 380px;
+
+}
+
+
+#Hstudent{
+    background-color:slateblue;
+    color: white;
+    border-radius: 7px;
+    border-width: 2px;
+    border-color: blueviolet;
+}
+#Hattendence{
+   
+     background-color:seagreen;
+    color: white;
+    border-radius: 7px;
+    border-width: 2px;
+
+}
+#Hfaculty{
+     background-color:red;
+     color: white;
+    border-radius: 7px;
+    border-width: 2px;
+    border-color: blueviolet;
+   
+
+}
+#Hfees{
+    background-color:black;
+    color: white;
+    border-radius: 7px;
+    border-width: 2px;
+    border-color: blueviolet;
+       
+}
+#Hresult{
+    background-color:gold;
+    color: white;
+    border-radius: 7px;
+    border-width: 2px;
+    border-color: blueviolet;
+}
+#Hupdate{
+     background-color:purple;
+    color: white;
+    border-radius: 7px;
+    border-width: 2px;
+    border-color: rgb(118, 10, 219);
+}
+
+#Hh1{
+    background-color:yellowgreen;
+    color: blue;
+    text-align: center;
+    
+}
+#Hh5{
+    background-color:lightyellow;
+    color:blueviolet;
+    text-align: center;
+
+}
+#Rotpbutton{
+    background-color: green;
+    color: black;
+}

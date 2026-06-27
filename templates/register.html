@@ -1,0 +1,42 @@
+<html>
+<head>
+<title> using forms in web</title>
+ <link rel="stylesheet"
+    href="{{url_for('static',filename='style2.css')}}">
+</head>
+<br>
+<body>
+    <div class="Rcantainer">
+<center>
+<form action="/register" method="POST">
+
+Enter your name: <input type="text" name="name"placeholder="Enter your full name"id="Rname"><br><br>
+Email : <input type="email" name="email"placeholder="enter enail"id="Remail" required><br><br>
+Mobile: <input type="number" name="mobile"placeholder="cell"id="Rcell" maxlength="10" pattern="[0-9]{10}"inputmode="numeric"required ><br><br>
+Enter date of birth :<input type="date" name ="dob"placeholder="dd-mm-yyyy"id="Rdate"requaired><br><br>
+<!-- Aadhar : <input type="number" name="aadhar"placeholde="enter aadhar"id="Raadhar"><br><br> -->
+password : <input type="password" name="password"placeholder="enter password"id="Rpassword"><br><br>
+<!-- Gender:<br><br> -->
+<!-- Male: <input type="radio" name="gender" value="male"id="gender"><br><br>
+Female: <input type="radio" name="gender" value="female"><br><br><br><br> -->
+OTP : <input type="number"value="text"id="Rotp"name="otp"placeholder="Enter OTP" maxlength="6"inputmethod="numeric"pattern="[0-9]{6}" oninput="this.value.replace(/[^0-9]/g,'')"required>
+
+
+<button type="submit" 
+formaction="/generate_otp"
+formmethod="POST" 
+formnovalidate
+id="Rotpbutton">
+Generate OTP</button><br><br>
+
+
+<button type="submit" id="Rregister"><b>REGISTER</b></button>
+
+
+</form>
+
+
+</center>
+</div>
+</body>
+</html>
